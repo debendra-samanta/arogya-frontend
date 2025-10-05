@@ -1,4 +1,4 @@
-const BASE_URL = 'http://localhost:3000'
+const BASE_URL = 'https://arogya-backend-six.vercel.app'
 
 class ApiService {
   constructor() {
